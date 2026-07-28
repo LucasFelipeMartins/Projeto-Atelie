@@ -1,0 +1,440 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  /* Paleta Refinada */
+  --bg-main: #F9F7F2; /* Creme mais suave */
+  --bg-white: #FFFFFF;
+  --text-main: #2C2825; /* Marrom quase preto, menos duro que #000 */
+  --text-light: #66605B;
+  
+  --accent: #C49A6C;
+  --accent-dark: #A67C52;
+  --accent-light: #EBE0D3;
+  
+  --success: #4A7C59;
+  --border-soft: #E0DED9;
+
+  /* Espaçamentos e Bordas */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --container-max: 1240px;
+  --header-height: 80px;
+
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --shadow-soft: 0 10px 40px -10px rgba(0,0,0,0.08);
+  --shadow-hover: 0 20px 50px -12px rgba(196, 154, 108, 0.25);
+}
+
+/* Reset Moderno */
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+body {
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Lato', sans-serif;
+  line-height: 1.6;
+  padding-top: var(--header-height); /* Compensa o header fixo */
+}
+
+h1, h2, h3, h4, .logo, .eyebrow {
+  font-family: 'Playfair Display', serif;
+}
+
+img { max-width: 100%; display: block; height: auto; }
+a { text-decoration: none; color: inherit; transition: var(--transition); }
+ul { list-style: none; }
+
+/* --- HEADER & NAVEGAÇÃO REFINADA --- */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  height: var(--header-height);
+  border-bottom: 1px solid var(--border-soft);
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text-main);
+  letter-spacing: -0.5px;
+}
+
+/* Navegação Desktop */
+.nav-desktop {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-desktop a {
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: 'Lato', sans-serif;
+  position: relative;
+}
+
+.nav-desktop a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px; left: 0; width: 0; height: 1px;
+  background: var(--accent);
+  transition: var(--transition);
+}
+
+.nav-desktop a:hover::after { width: 100%; }
+
+/* Ícones de Ação (Busca, Cart, Fav) */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.icon-btn {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-main);
+  background: transparent;
+  border: 1px solid transparent;
+  position: relative;
+  transition: var(--transition);
+}
+
+.icon-btn:hover {
+  background: var(--bg-main);
+  border-color: var(--border-soft);
+  color: var(--accent-dark);
+}
+
+.icon-btn .badge {
+  position: absolute;
+  top: 2px; right: 2px;
+  background: var(--accent);
+  color: white;
+  font-size: 0.65rem;
+  width: 18px; height: 18px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  font-family: 'Lato'; font-weight: 700;
+}
+
+/* Menu Mobile Trigger (Hambúrguer) */
+.menu-trigger {
+  display: none; /* Escondido no Desktop */
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.menu-trigger span {
+  width: 24px; height: 2px;
+  background: var(--text-main);
+  transition: var(--transition);
+}
+
+/* --- COMPONENTES UI --- */
+.primary-btn {
+  background: var(--text-main);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+  border: none;
+  cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  box-shadow: var(--shadow-soft);
+}
+
+.primary-btn:hover {
+  background: var(--accent-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Inputs Refinados */
+input, select, textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  background: var(--bg-white);
+  font-family: 'Lato', sans-serif;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(196, 154, 108, 0.15);
+}
+
+/* Grid de Produtos Geral */
+.grid-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 40px 5%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+/* Animação de entrada dos produtos */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  opacity: 0; /* Começa invisível */
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Badge Pulo (quando adiciona item) */
+.bump {
+  animation: bump 0.3s ease;
+}
+@keyframes bump {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}
+
+/* Toast Notification (Popup) */
+.toast-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 2000;
+}
+
+.toast {
+  background: rgba(44, 40, 37, 0.95);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  animation: slideInRight 0.3s ease forwards;
+}
+
+.toast.hide {
+  animation: fadeOut 0.3s ease forwards;
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+@keyframes fadeOut {
+  to { opacity: 0; }
+}
+
+/* ============================================================
+   CONFIGURAÇÃO DE NAVEGAÇÃO & LAYOUT (Mobile First)
+   1. Base (Mobile): Header + Barra de Pesquisa Fixa + Menu Dropdown
+   2. Desktop (769px+): Header Horizontal Padrão
+============================================================ */
+
+/* --- 1. ESTADO BASE (MOBILE / DEFAULT) --- */
+
+/* Ajuste do Corpo: Compensar Header (80px) + Barra Pesquisa (60px) */
+body {
+  padding-top: 140px; 
+}
+
+/* Botão Hambúrguer */
+.menu-trigger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 1100;
+  margin-left: 15px;
+  padding: 5px;
+  width: 40px;
+  height: 40px;
+}
+
+.menu-trigger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--text-main);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Animação do X */
+.menu-trigger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-trigger.active span:nth-child(2) { opacity: 0; }
+.menu-trigger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+
+/* --- BARRA DE PESQUISA (Posicionada abaixo do Header no Mobile) --- */
+.header-actions input {
+  position: absolute;
+  top: 100%; /* Cola na parte de baixo do header */
+  left: 0;
+  width: 100%;
+  height: 60px; /* Altura confortável para toque */
+  padding: 0 20px;
+  background: var(--bg-white);
+  border: none;
+  border-top: 1px solid var(--border-soft);
+  border-bottom: 1px solid var(--border-soft);
+  border-radius: 0; /* Retangular */
+  z-index: 1040; /* Acima do conteúdo, abaixo do menu */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+/* Ajuste de ícones para não ficarem colados */
+.header-actions {
+  gap: 10px; 
+}
+
+
+/* --- MENU DROPDOWN (Mobile) --- */
+.nav-desktop {
+  display: none;
+  position: absolute;
+  /* IMPORTANTE: Começa DEPOIS da barra de pesquisa (100% header + 60px input) */
+  top: calc(100% + 60px); 
+  left: 0; /* Largura total para ficar mais elegante */
+  right: 0;
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-soft);
+  flex-direction: column;
+  padding: 10px 0;
+  gap: 0;
+  z-index: 1030; /* Abaixo da barra de pesquisa visualmente se rolar */
+  opacity: 0;
+}
+
+.nav-desktop.active {
+  display: flex;
+  opacity: 1;
+  animation: fadeInUp 0.3s ease forwards;
+}
+
+.nav-desktop a {
+  padding: 16px 25px; /* Links maiores */
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  width: 100%;
+  color: var(--text-main);
+  display: block;
+  font-weight: 700;
+}
+
+.nav-desktop a:last-child { border-bottom: none; }
+
+.nav-desktop a:hover {
+  background: var(--bg-main);
+  color: var(--accent);
+}
+
+.nav-desktop a::after { display: none; }
+
+
+/* --- 2. ESTADO DESKTOP (A PARTIR DE 769px) --- */
+@media (min-width: 769px) {
+
+  /* Restaura Padding do Corpo */
+  body {
+    padding-top: var(--header-height);
+  }
+
+  /* Oculta Hambúrguer */
+  .menu-trigger {
+    display: none !important; 
+  }
+
+  /* Restaura Barra de Pesquisa para dentro do Header */
+  .header-actions input {
+    position: static;
+    top: auto;
+    left: auto;
+    width: 250px; /* Tamanho fixo ou 100% do container */
+    height: auto;
+    padding: 10px 16px;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    box-shadow: none;
+    z-index: auto;
+  }
+  
+  .header-actions {
+    gap: 16px;
+  }
+
+  /* Restaura Menu Horizontal */
+  .nav-desktop {
+    display: flex !important;
+    position: static;
+    top: auto;
+    flex-direction: row;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    gap: 32px;
+    opacity: 1;
+    animation: none;
+  }
+
+  .nav-desktop a {
+    padding: 0;
+    border-bottom: none;
+    width: auto;
+    font-weight: 600;
+  }
+
+  .nav-desktop a:hover {
+    background: transparent;
+    color: inherit;
+  }
+  
+  /* Linha decorativa Desktop */
+  .nav-desktop a::after { 
+    content: ''; 
+    display: block; 
+    position: absolute;
+    bottom: -4px; left: 0; width: 0; height: 1px;
+    background: var(--accent);
+    transition: width 0.3s ease;
+  }
+  .nav-desktop a:hover::after { width: 100%; }
+}
+
+/* --- 3. OUTROS RESPONSIVOS --- */
+@media (max-width: 600px) {
+  :root { --header-height: 60px; }
+  
+  /* Ajuste fino do padding no mobile pequeno */
+  body { padding-top: 120px; } /* 60px Header + 60px Search */
+  
+  .grid-produtos { grid-template-columns: 1fr; gap: 20px; padding: 20px; }
+  .header { padding: 0 20px; }
+  .logo { font-size: 1.3rem; }
+  .toast-container { right: 0; left: 0; bottom: 0; }
+  .toast { border-radius: 0; text-align: center; }
+}

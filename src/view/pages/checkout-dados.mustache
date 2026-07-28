@@ -1,0 +1,139 @@
+{{>partials/headerCheckout}}
+
+<main class="checkout-shell">
+  <div class="checkout-heading">
+    <div>
+      <p class="eyebrow">Etapa 2 de 3</p>
+      <h1>Dados e entrega</h1>
+      <p class="lede">Preencha suas informações e escolha como receber.</p>
+    </div>
+    <div class="secure-badge">
+      <span class="dot"></span>
+      Ambiente seguro
+    </div>
+  </div>
+
+  <div class="checkout-progress">
+    <div class="progress-step done">
+      <span class="badge">1</span>
+      <div>
+        <strong>Itens</strong>
+        <small>Produtos e total</small>
+      </div>
+    </div>
+    <div class="progress-divider"></div>
+    <div class="progress-step active">
+      <span class="badge">2</span>
+      <div>
+        <strong>Dados</strong>
+        <small>Identificação e entrega</small>
+      </div>
+    </div>
+    <div class="progress-divider"></div>
+    <div class="progress-step">
+      <span class="badge">3</span>
+      <div>
+        <strong>Pagamento</strong>
+        <small>Finalize a compra</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="checkout-grid">
+    <div class="checkout-col">
+      <section class="checkout-card step-card">
+        <div class="card-header">
+          <div>
+            <h3>Dados do cliente</h3>
+            <p>Informações para emissão e entrega.</p>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-control full">
+            <label>Nome completo</label>
+            <input type="text" placeholder="Digite seu nome">
+          </div>
+          <div class="form-control">
+            <label>E-mail</label>
+            <input type="email" placeholder="voce@email.com">
+          </div>
+          <div class="form-control">
+            <label>Telefone</label>
+            <input type="tel" placeholder="(11) 90000-0000">
+          </div>
+          <div class="form-control">
+            <label>CPF</label>
+            <input type="text" placeholder="000.000.000-00">
+          </div>
+          <div class="form-control full">
+            <label>Endereço</label>
+            <input type="text" placeholder="Rua, número e complemento">
+          </div>
+          <div class="form-control">
+            <label>Cidade</label>
+            <input type="text" placeholder="Cidade">
+          </div>
+          <div class="form-control">
+            <label>CEP</label>
+            <input type="text" placeholder="00000-000">
+          </div>
+        </div>
+
+        <div class="delivery-options">
+          <p>Como deseja receber?</p>
+          <label class="radio-card">
+            <input type="radio" name="entrega" checked>
+            <div>
+              <strong>Retirar no ateliê</strong>
+              <span>Rua Aurora, 214 - São Paulo</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="entrega">
+            <div>
+              <strong>Entrega em domicílio</strong>
+              <span>Prazo estimado: 3-5 dias úteis</span>
+            </div>
+          </label>
+        </div>
+
+        <div class="cta-actions">
+          <a class="secondary-btn" href="checkout.html">Voltar para carrinho</a>
+          <a class="primary-btn" href="checkout-pagamento.html">Ir para pagamento</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="checkout-col">
+      <section class="checkout-card step-card sticky-card">
+        <div class="card-header">
+          <div>
+            <h3>Totais do pedido</h3>
+            <p>Confirme valores antes de pagar.</p>
+          </div>
+        </div>
+
+        <div class="resume">
+          <div class="resume-row">
+            <span>Produtos</span>
+            <strong>R$ 189,90</strong>
+          </div>
+          <div class="resume-row">
+            <span>Frete</span>
+            <strong>Retirada grátis</strong>
+          </div>
+          <div class="resume-row total">
+            <span>Total</span>
+            <strong>R$ 189,90</strong>
+          </div>
+        </div>
+
+        <a class="primary-btn" href="checkout-pagamento.html">Ir para pagamento</a>
+        <p class="secure-note">Última etapa: escolha o pagamento.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+{{>partials/footer}}

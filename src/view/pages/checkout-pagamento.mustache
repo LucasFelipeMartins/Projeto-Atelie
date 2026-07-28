@@ -1,0 +1,141 @@
+{{>partials/headerCheckout}}
+
+<main class="checkout-shell">
+  <div class="checkout-heading">
+    <div>
+      <p class="eyebrow">Etapa 3 de 3</p>
+      <h1>Pagamento</h1>
+      <p class="lede">Selecione a forma de pagamento e finalize.</p>
+    </div>
+    <div class="secure-badge">
+      <span class="dot"></span>
+      Ambiente seguro
+    </div>
+  </div>
+
+  <div class="checkout-progress">
+    
+    <div class="progress-step done">
+      <span class="badge">✓</span> 
+      <div>
+        <strong>Itens</strong>
+        <small>Revisado</small>
+      </div>
+    </div>
+    
+    <div class="progress-divider"></div>
+
+    <div class="progress-step done">
+      <span class="badge">✓</span>
+      <div>
+        <strong>Dados</strong>
+        <small>Preenchido</small>
+      </div>
+    </div>
+    
+    <div class="progress-divider"></div>
+
+    <div class="progress-step active">
+      <span class="badge">3</span>
+      <div>
+        <strong>Pagamento</strong>
+        <small>Finalizar</small>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="checkout-grid">
+    <div class="checkout-col">
+      <section class="checkout-card step-card">
+        <div class="card-header">
+          <span class="pill">Etapa 3</span>
+          <div>
+            <h3>Forma de pagamento</h3>
+            <p>Escolha o método preferido.</p>
+          </div>
+        </div>
+
+        <div class="payment-options">
+          <label class="radio-card">
+            <input type="radio" name="pagamento" checked>
+            <div>
+              <strong>Cartão de crédito</strong>
+              <span>Parcele em até 3x sem juros</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="pagamento">
+            <div>
+              <strong>Pix</strong>
+              <span>Liberação imediata</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="pagamento">
+            <div>
+              <strong>Boleto bancário</strong>
+              <span>Compensação em até 2 dias úteis</span>
+            </div>
+          </label>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-control full">
+            <label>Número do cartão</label>
+            <input type="text" placeholder="0000 0000 0000 0000">
+          </div>
+          <div class="form-control">
+            <label>Validade</label>
+            <input type="text" placeholder="MM/AA">
+          </div>
+          <div class="form-control">
+            <label>CVV</label>
+            <input type="text" placeholder="123">
+          </div>
+          <div class="form-control full">
+            <label>Nome impresso</label>
+            <input type="text" placeholder="Como está no cartão">
+          </div>
+        </div>
+
+        <div class="cta-actions">
+          <a class="secondary-btn" href="checkout-dados.html">Voltar para dados</a>
+          <button class="primary-btn" type="button" onclick="alert('Compra realizada com sucesso! 🎉')">Confirmar pedido</button>
+        </div>
+        <p class="secure-note">Compra segura • Criptografia SSL • Suporte dedicado</p>
+      </section>
+    </div>
+
+    <div class="checkout-col">
+      <section class="checkout-card step-card sticky-card">
+        <div class="card-header">
+          <div>
+            <h3>Totais do pedido</h3>
+            <p>Confira antes de confirmar.</p>
+          </div>
+        </div>
+
+        <div class="resume">
+          <div class="resume-row">
+            <span>Produtos</span>
+            <strong>R$ 189,90</strong>
+          </div>
+          <div class="resume-row">
+            <span>Frete</span>
+            <strong>Retirada grátis</strong>
+          </div>
+          <div class="resume-row total">
+            <span>Total a pagar</span>
+            <strong>R$ 189,90</strong>
+          </div>
+        </div>
+
+        <a class="primary-btn" href="#" onclick="alert('Revisado! Pronto para pagar.')">Revisar pedido</a>
+        <p class="secure-note">Suas informações estão protegidas.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+{{>partials/footer}}

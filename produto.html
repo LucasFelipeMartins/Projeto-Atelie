@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produto | Ateliê Aurora</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/produto.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">Ateliê Aurora</div>
+  
+  <div class="menu-trigger" id="menuBtn">
+    <span></span><span></span><span></span>
+  </div>
+
+  <nav class="nav-desktop" id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="index.html#produtos">Coleção</a>
+    <a href="index.html#sobre">Sobre</a>
+  </nav>
+
+  <div class="header-actions">
+    <a href="checkout.html" class="icon-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <path d="M16 10a4 4 0 0 1-8 0"></path>
+      </svg>
+      <span class="badge">0</span>
+    </a>
+  </div>
+</header>
+
+<main class="product-shell">
+  <div class="product-gallery" id="galeria">
+    </div>
+
+  <div class="product-details">
+    <span class="prod-category">Artesanal</span>
+    <h1 class="prod-title" id="nome">Carregando...</h1>
+    <p class="prod-price" id="preco">...</p>
+
+    <div class="prod-desc" id="descricao">
+      </div>
+
+    <div class="actions-row">
+      <button class="primary-btn btn-cart">Adicionar à Sacola</button>
+      <button class="btn-fav">♡</button>
+    </div>
+
+    <div class="specs-list">
+      <h3>Detalhes</h3>
+      <ul id="detalhes">
+        </ul>
+    </div>
+  </div>
+</main>
+<script src="js/main.js"></script>
+<script>
+  // Script simples para menu mobile
+  const menuBtn = document.getElementById('menuBtn');
+  const navMenu = document.getElementById('navMenu');
+  
+  menuBtn.addEventListener('click', () => {
+    document.body.classList.toggle('menu-active');
+    navMenu.classList.toggle('active');
+  });
+</script>
+</body>
+</html>

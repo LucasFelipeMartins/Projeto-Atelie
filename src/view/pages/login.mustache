@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <title>Login | Atelie da Simone</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/login.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">Atelie da Simone</div>
+      <div class="menu-trigger" onclick="this.classList.toggle('active'); document.querySelector('.nav-desktop').classList.toggle('active');">
+        <span></span><span></span><span></span>
+      </div>
+      <nav class="nav-desktop">
+        <a href="/home">Home</a>
+      </nav>
+    </header>
+
+    <main class="login-shell">
+      <div class="login-card">
+        <section class="login-aside">
+          <p class="login-kicker">Atelie da Simone</p>
+          <h1>Bem-vindo</h1>
+          <p class="login-lede">
+            Entre para acompanhar seus pedidos, favoritos e novidades feitas a mao.
+          </p>
+          <ul class="login-highlights">
+            <li>Compras artesanais com autenticidade</li>
+            <li>Favoritos salvos para depois</li>
+            <li>Acesso rapido aos pedidos</li>
+          </ul>
+        </section>
+
+        <section class="login-form">
+          <h2>Login</h2>
+          <p class="login-sub">Informe seus dados para continuar.</p>
+
+          <form action="#" method="post">
+            <div class="form-control">
+              <label for="fullName">Nome completo</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Seu nome completo" autocomplete="name" required>
+            </div>
+
+            <div class="form-control">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="voce@email.com" autocomplete="email" required>
+            </div>
+
+            <div class="form-control">
+              <label for="password">Senha</label>
+              <input type="password" id="password" name="password" placeholder="Sua senha" autocomplete="current-password" required>
+            </div>
+
+            <button type="submit" class="primary-btn">Entrar</button>
+            <div class="login-divider">
+              <span>ou</span>
+            </div>
+            <a class="ghost-btn" href="/home">Fazer depois</a>
+          </form>
+        </section>
+      </div>
+    </main>
+
+{{>partials/footer}}

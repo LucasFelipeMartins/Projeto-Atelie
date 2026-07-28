@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Favoritos | Ateliê Aurora</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/favoritos.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body data-page="favoritos" data-favoritos="bolsa-01,toalha-01">
+
+<header class="header">
+  <div class="logo">Ateliê Aurora</div>
+  <div class="menu-trigger" onclick="this.classList.toggle('active'); document.querySelector('.nav-desktop').classList.toggle('active');">
+    <span></span><span></span><span></span>
+  </div>
+  <nav class="nav-desktop">
+    <a href="/">Home</a>
+    <a href="checkout.html">Carrinho</a>
+  </nav>
+</header>
+
+<main class="checkout-shell">
+  <div class="checkout-heading">
+    <div>
+      <p class="eyebrow">Sua lista de desejos</p>
+      <h1>Favoritos</h1>
+      <p class="lede">Peças salvas para comprar depois.</p>
+    </div>
+  </div>
+
+  <div class="grid-produtos">
+    <!-- Produtos carregados via JS -->
+  </div>
+  
+  <div id="empty-state" style="display:none; text-align:center; padding: 60px 0;">
+    <h3>Sua lista está vazia</h3>
+    <a href="index.html" class="primary-btn" style="margin-top:20px;">Explorar Loja</a>
+  </div>
+
+</main>
+
+{{>partials/footer}}

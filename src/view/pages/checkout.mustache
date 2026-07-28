@@ -1,0 +1,116 @@
+{{>partials/headerCheckout}}
+
+<main class="checkout-shell">
+  <div class="checkout-heading">
+    <div>
+      <p class="eyebrow">Finalizar compra</p>
+      <h1>Checkout premium</h1>
+      <p class="lede">Revise os itens, confirme seus dados e escolha o pagamento.</p>
+    </div>
+    <div class="secure-badge">
+      <span class="dot"></span>
+      Ambiente seguro
+    </div>
+  </div>
+
+  <div class="checkout-progress">
+    <div class="progress-step active">
+      <span class="badge">1</span>
+      <div>
+        <strong>Itens</strong>
+        <small>Produtos e total</small>
+      </div>
+    </div>
+    <div class="progress-divider"></div>
+    <div class="progress-step">
+      <span class="badge">2</span>
+      <div>
+        <strong>Dados</strong>
+        <small>Identificação e entrega</small>
+      </div>
+    </div>
+    <div class="progress-divider"></div>
+    <div class="progress-step">
+      <span class="badge">3</span>
+      <div>
+        <strong>Pagamento</strong>
+        <small>Finalize a compra</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="checkout-grid">
+    <div class="checkout-col">
+      <section class="checkout-card step-card">
+        <div class="card-header">
+          <div>
+            <h3>Produtos no carrinho</h3>
+            <p>Confira itens, quantidade e valores.</p>
+          </div>
+        </div>
+
+        <div class="cart-list">
+          <div class="cart-item">
+            <div class="thumb">BA</div>
+            <div class="cart-info">
+              <p class="cart-title">Bolsa Artesanal Aura</p>
+              <p class="cart-meta">Cor areia • Alça em couro</p>
+            </div>
+            <div class="cart-qty">
+              <button type="button" class="qty-btn">-</button>
+              <span>1</span>
+              <button type="button" class="qty-btn">+</button>
+            </div>
+            <div class="cart-price">R$ 189,90</div>
+          </div>
+        </div>
+
+        <div class="cart-total">
+          <div>
+            <span>Subtotal</span>
+            <strong>R$ 189,90</strong>
+          </div>
+          <div>
+            <span>Frete</span>
+            <strong>Retirada grátis</strong>
+          </div>
+          <div class="total-row">
+            <span>Total</span>
+            <strong>R$ 189,90</strong>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="checkout-col">
+      <section class="checkout-card step-card sticky-card">
+        <div class="card-header">
+          <div>
+            <h3>Totais do pedido</h3>
+            <p>Revise os valores antes de avançar.</p>
+          </div>
+        </div>
+
+        <div class="resume">
+          <div class="resume-row">
+            <span>Produtos</span>
+            <strong>R$ 189,90</strong>
+          </div>
+          <div class="resume-row">
+            <span>Frete</span>
+            <strong>Retirada grátis</strong>
+          </div>
+          <div class="resume-row total">
+            <span>Total</span>
+            <strong>R$ 189,90</strong>
+          </div>
+        </div>
+
+        <a class="primary-btn" href="checkout-dados.html">Continuar para dados</a>
+        <p class="secure-note">Próxima etapa: preencher dados e entrega.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+{{>partials/footer}}
